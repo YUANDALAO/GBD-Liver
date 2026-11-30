@@ -1,0 +1,829 @@
+domain,predictor,contrast,countries,rho,status
+LifestyleDiets,Alcohol,level_2021,179,-0.15907455008192195,estimated
+LifestyleDiets,Alcohol,change_2010_2021,171,-0.05450271098417147,estimated
+LifestyleDiets,AlcoholUse,level_2021,201,-0.21556524309147332,estimated
+LifestyleDiets,AlcoholUse,change_2010_2021,201,-0.101504359391163,estimated
+LifestyleDiets,Almonds,level_2021,150,-0.15412619958359397,estimated
+LifestyleDiets,Almonds,change_2010_2021,123,0.09787597120672538,estimated
+LifestyleDiets,AnimalFats,level_2021,179,-0.28262190944344373,estimated
+LifestyleDiets,AnimalFats,change_2010_2021,172,0.03596267183619756,estimated
+LifestyleDiets,AntenatalCare,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,AntenatalCare,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Apples,level_2021,178,-0.18764196642022105,estimated
+LifestyleDiets,Apples,change_2010_2021,171,-0.00877315613425881,estimated
+LifestyleDiets,Apricots,level_2021,164,-0.14725230718145108,estimated
+LifestyleDiets,Apricots,change_2010_2021,139,0.056619509666636925,estimated
+LifestyleDiets,Aromatics,level_2021,177,-0.33059497141160393,estimated
+LifestyleDiets,Aromatics,change_2010_2021,158,0.05915201648277251,estimated
+LifestyleDiets,Artichokes,level_2021,134,-0.26331529018039584,estimated
+LifestyleDiets,Artichokes,change_2010_2021,106,-0.06921690148280132,estimated
+LifestyleDiets,Asparagus,level_2021,156,-0.17913470914654803,estimated
+LifestyleDiets,Asparagus,change_2010_2021,123,0.24713371404364384,estimated
+LifestyleDiets,Avocados,level_2021,166,-0.34049267124452404,estimated
+LifestyleDiets,Avocados,change_2010_2021,143,0.29167220553977874,estimated
+LifestyleDiets,Bananas,level_2021,176,-0.18388963866779573,estimated
+LifestyleDiets,Bananas,change_2010_2021,164,0.17890713207187842,estimated
+LifestyleDiets,Barley,level_2021,176,-0.071790375063173,estimated
+LifestyleDiets,Barley,change_2010_2021,160,-0.07141727399971481,estimated
+LifestyleDiets,Beef,level_2021,179,-0.032916954365702085,estimated
+LifestyleDiets,Beef,change_2010_2021,172,-0.23498974996039082,estimated
+LifestyleDiets,BiomassCooking,level_2021,159,0.3362033890818141,estimated
+LifestyleDiets,BiomassCooking,change_2010_2021,159,0.1466515895214414,estimated
+LifestyleDiets,Blueberries,level_2021,82,-0.14974691995931022,estimated
+LifestyleDiets,Blueberries,change_2010_2021,44,,insufficient coverage or variation
+LifestyleDiets,BroadBeans,level_2021,155,-0.15812234910873807,estimated
+LifestyleDiets,BroadBeans,change_2010_2021,135,0.021832765137274054,estimated
+LifestyleDiets,Buckwheat,level_2021,72,-0.22816558901892117,estimated
+LifestyleDiets,Buckwheat,change_2010_2021,41,,insufficient coverage or variation
+LifestyleDiets,BullyVictim,level_2021,201,0.11389833013152062,estimated
+LifestyleDiets,BullyVictim,change_2010_2021,201,-0.30119550761046254,estimated
+LifestyleDiets,C_Section,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,C_Section,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Cabbages,level_2021,176,-0.04095779463587671,estimated
+LifestyleDiets,Cabbages,change_2010_2021,166,-0.15528100293152128,estimated
+LifestyleDiets,Calcium,level_2021,179,-0.20296006310605202,estimated
+LifestyleDiets,Calcium,change_2010_2021,177,0.07844775210274332,estimated
+LifestyleDiets,Cantaloupes,level_2021,169,-0.16672800621938452,estimated
+LifestyleDiets,Cantaloupes,change_2010_2021,149,-0.03205709139592943,estimated
+LifestyleDiets,Carbohydrate,level_2021,179,0.0134507778635395,estimated
+LifestyleDiets,Carbohydrate,change_2010_2021,177,-0.0726012826641195,estimated
+LifestyleDiets,CarrotsTurnips,level_2021,175,-0.2774313958748636,estimated
+LifestyleDiets,CarrotsTurnips,change_2010_2021,158,-0.14720624201980123,estimated
+LifestyleDiets,CashewNuts,level_2021,148,0.01876326861793441,estimated
+LifestyleDiets,CashewNuts,change_2010_2021,119,0.06133600707713959,estimated
+LifestyleDiets,CauliflowersBroccoli,level_2021,172,-0.22771694743969717,estimated
+LifestyleDiets,CauliflowersBroccoli,change_2010_2021,149,-0.01490905481513114,estimated
+LifestyleDiets,Cereals,level_2021,179,-0.03193976339376073,estimated
+LifestyleDiets,Cereals,change_2010_2021,170,0.043049427029584836,estimated
+LifestyleDiets,CharcoalCooking,level_2021,159,0.2626611727776798,estimated
+LifestyleDiets,CharcoalCooking,change_2010_2021,159,-0.15960064567840693,estimated
+LifestyleDiets,Cherries,level_2021,159,-0.17229080966832555,estimated
+LifestyleDiets,Cherries,change_2010_2021,129,0.18624384952921694,estimated
+LifestyleDiets,Chestnuts,level_2021,147,0.06266180104932513,estimated
+LifestyleDiets,Chestnuts,change_2010_2021,116,-0.031945873617809865,estimated
+LifestyleDiets,ChewingTobacco,level_2021,201,0.24389094133293926,estimated
+LifestyleDiets,ChewingTobacco,change_2010_2021,201,0.045031771833899815,estimated
+LifestyleDiets,ChildhoodSexualAbuse,level_2021,201,0.17072410226097237,estimated
+LifestyleDiets,ChildhoodSexualAbuse,change_2010_2021,201,-0.22136249445840106,estimated
+LifestyleDiets,ChilliesDry,level_2021,178,0.02809068958040493,estimated
+LifestyleDiets,ChilliesDry,change_2010_2021,160,0.15314482363281606,estimated
+LifestyleDiets,ChilliesGreen,level_2021,176,-0.18646907027049298,estimated
+LifestyleDiets,ChilliesGreen,change_2010_2021,155,0.034776263362117726,estimated
+LifestyleDiets,Chocolate,level_2021,179,-0.13026133676843304,estimated
+LifestyleDiets,Chocolate,change_2010_2021,171,0.14223304906100062,estimated
+LifestyleDiets,CigaretteSmoking,level_2021,164,-0.12045531073824436,estimated
+LifestyleDiets,CigaretteSmoking,change_2010_2021,164,-0.17438320338413196,estimated
+LifestyleDiets,Cinnamon,level_2021,175,-0.39934020890900174,estimated
+LifestyleDiets,Cinnamon,change_2010_2021,153,0.1981833006482377,estimated
+LifestyleDiets,Cloves,level_2021,169,-0.2640791663925636,estimated
+LifestyleDiets,Cloves,change_2010_2021,142,0.014137235346796851,estimated
+LifestyleDiets,CoalCooking,level_2021,159,0.22141984647228266,estimated
+LifestyleDiets,CoalCooking,change_2010_2021,159,-0.11799858025306074,estimated
+LifestyleDiets,Coffee,level_2021,177,-0.16745886531738946,estimated
+LifestyleDiets,Coffee,change_2010_2021,161,0.052765169541117006,estimated
+LifestyleDiets,Cranberries,level_2021,68,-0.18136743082218768,estimated
+LifestyleDiets,Cranberries,change_2010_2021,47,,insufficient coverage or variation
+LifestyleDiets,CucumbersGherkins,level_2021,173,-0.17929514027820367,estimated
+LifestyleDiets,CucumbersGherkins,change_2010_2021,151,0.079786869767728,estimated
+LifestyleDiets,Currants,level_2021,107,-0.2633649470933257,estimated
+LifestyleDiets,Currants,change_2010_2021,80,-0.050493334773181325,estimated
+LifestyleDiets,DHA,level_2021,178,-0.014145313319449253,estimated
+LifestyleDiets,DHA,change_2010_2021,176,-0.026462681934016182,estimated
+LifestyleDiets,Dates,level_2021,175,0.05521905948786769,estimated
+LifestyleDiets,Dates,change_2010_2021,160,0.17854441593634032,estimated
+LifestyleDiets,DeliveryCare,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,DeliveryCare,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,DrugUse,level_2021,201,-0.2617659228609428,estimated
+LifestyleDiets,DrugUse,change_2010_2021,201,0.0188769026156347,estimated
+LifestyleDiets,EPA,level_2021,178,0.00046818738278901826,estimated
+LifestyleDiets,EPA,change_2010_2021,176,-0.10182041385282549,estimated
+LifestyleDiets,Egg,level_2021,179,-0.2679346447363832,estimated
+LifestyleDiets,Egg,change_2010_2021,172,0.1824305003230049,estimated
+LifestyleDiets,Eggplants,level_2021,159,-0.07882946238114136,estimated
+LifestyleDiets,Eggplants,change_2010_2021,135,-0.03877568893170058,estimated
+LifestyleDiets,ElectricityCooking,level_2021,159,-0.004443064919303165,estimated
+LifestyleDiets,ElectricityCooking,change_2010_2021,159,-0.08742284807946497,estimated
+LifestyleDiets,Fats,level_2021,179,-0.2381366123794906,estimated
+LifestyleDiets,Fats,change_2010_2021,177,0.2204410357378077,estimated
+LifestyleDiets,Fiber,level_2021,179,0.10407367403930216,estimated
+LifestyleDiets,Fiber,change_2010_2021,177,0.027266254480652327,estimated
+LifestyleDiets,Figs,level_2021,139,-0.10199688465978785,estimated
+LifestyleDiets,Figs,change_2010_2021,115,-0.052744654526074713,estimated
+LifestyleDiets,Freshwater,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,Freshwater,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Fruit,level_2021,179,-0.2182509231233042,estimated
+LifestyleDiets,Fruit,change_2010_2021,172,0.15998226507159685,estimated
+LifestyleDiets,GasCooking,level_2021,159,-0.4050484582531722,estimated
+LifestyleDiets,GasCooking,change_2010_2021,159,-0.08323537206212343,estimated
+LifestyleDiets,Ginger,level_2021,173,-0.18214656820523692,estimated
+LifestyleDiets,Ginger,change_2010_2021,147,0.15091443489735318,estimated
+LifestyleDiets,Grapes,level_2021,178,-0.1886415233323207,estimated
+LifestyleDiets,Grapes,change_2010_2021,166,-0.02600246281309925,estimated
+LifestyleDiets,GreenCorn,level_2021,91,-0.18333047778606634,estimated
+LifestyleDiets,GreenCorn,change_2010_2021,61,0.09902857356284929,estimated
+LifestyleDiets,GreenGarlic,level_2021,177,-0.22955497445816678,estimated
+LifestyleDiets,GreenGarlic,change_2010_2021,164,0.0627340180810117,estimated
+LifestyleDiets,Hazelnuts,level_2021,135,-0.058192931765429716,estimated
+LifestyleDiets,Hazelnuts,change_2010_2021,102,-0.12546489902416025,estimated
+LifestyleDiets,HighProcessMeat,level_2021,201,0.0323008718782326,estimated
+LifestyleDiets,HighProcessMeat,change_2010_2021,201,-0.016655829762080687,estimated
+LifestyleDiets,HighRedMeat,level_2021,201,-0.1078424708142456,estimated
+LifestyleDiets,HighRedMeat,change_2010_2021,201,0.07461947687306045,estimated
+LifestyleDiets,HighSodium,level_2021,201,-0.0744096349933501,estimated
+LifestyleDiets,HighSodium,change_2010_2021,201,0.19196246490320676,estimated
+LifestyleDiets,HighSugarBeverage,level_2021,201,-0.2548647849859613,estimated
+LifestyleDiets,HighSugarBeverage,change_2010_2021,201,0.2575424855918428,estimated
+LifestyleDiets,HighTFA,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,HighTFA,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,HouseholdSolidFuel,level_2021,201,0.2611881188118812,estimated
+LifestyleDiets,HouseholdSolidFuel,change_2010_2021,201,0.16456036648440964,estimated
+LifestyleDiets,IceCream,level_2021,175,0.009544202885822905,estimated
+LifestyleDiets,IceCream,change_2010_2021,157,-0.093680328474875,estimated
+LifestyleDiets,InfantWithoutVegFruit,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,InfantWithoutVegFruit,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,IntimatePartnerViolence,level_2021,201,0.1764637209989656,estimated
+LifestyleDiets,IntimatePartnerViolence,change_2010_2021,201,-0.006126791783655978,estimated
+LifestyleDiets,IodizedSalt,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,IodizedSalt,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Iron,level_2021,179,0.025987071002096625,estimated
+LifestyleDiets,Iron,change_2010_2021,177,0.03266837957122915,estimated
+LifestyleDiets,IronDeficienency,level_2021,201,0.2656819861090587,estimated
+LifestyleDiets,IronDeficienency,change_2010_2021,201,0.08553568789714794,estimated
+LifestyleDiets,KeroseneCooking,level_2021,159,0.04422880498370709,estimated
+LifestyleDiets,KeroseneCooking,change_2010_2021,159,0.022606662903351706,estimated
+LifestyleDiets,Kiwi,level_2021,173,-0.22635945086223658,estimated
+LifestyleDiets,Kiwi,change_2010_2021,138,0.07278675370166242,estimated
+LifestyleDiets,Lamb,level_2021,179,0.11445609189630279,estimated
+LifestyleDiets,Lamb,change_2010_2021,172,-0.18030389860927354,estimated
+LifestyleDiets,LeeksAlliums,level_2021,162,-0.03699377146438805,estimated
+LifestyleDiets,LeeksAlliums,change_2010_2021,137,-0.018584463982955983,estimated
+LifestyleDiets,LemonsLimes,level_2021,178,-0.3572736232570382,estimated
+LifestyleDiets,LemonsLimes,change_2010_2021,161,0.31975986998994504,estimated
+LifestyleDiets,LettuceChicory,level_2021,175,-0.23149414844702057,estimated
+LifestyleDiets,LettuceChicory,change_2010_2021,154,0.033776547902091544,estimated
+LifestyleDiets,LowCalcium,level_2021,201,0.2730722624501256,estimated
+LifestyleDiets,LowCalcium,change_2010_2021,201,0.2133692921530959,estimated
+LifestyleDiets,LowFiber,level_2021,201,-0.17100783212649623,estimated
+LifestyleDiets,LowFiber,change_2010_2021,201,-0.11062509235998227,estimated
+LifestyleDiets,LowFruit,level_2021,201,0.17624649032067388,estimated
+LifestyleDiets,LowFruit,change_2010_2021,201,0.01713610166986848,estimated
+LifestyleDiets,LowGrain,level_2021,201,-0.20679030589626127,estimated
+LifestyleDiets,LowGrain,change_2010_2021,201,0.15214570710802425,estimated
+LifestyleDiets,LowLegume,level_2021,201,-0.05253731343283582,estimated
+LifestyleDiets,LowLegume,change_2010_2021,201,-0.12859317275011084,estimated
+LifestyleDiets,LowMilk,level_2021,201,0.2230840845278558,estimated
+LifestyleDiets,LowMilk,change_2010_2021,201,-0.013518545884439192,estimated
+LifestyleDiets,LowNutSeed,level_2021,201,-0.19282399881779222,estimated
+LifestyleDiets,LowNutSeed,change_2010_2021,201,-0.1342707255800207,estimated
+LifestyleDiets,LowOmega3,level_2021,201,-0.005959804935717452,estimated
+LifestyleDiets,LowOmega3,change_2010_2021,201,0.0007536574552977686,estimated
+LifestyleDiets,LowPUFA,level_2021,201,0.37049948278409933,estimated
+LifestyleDiets,LowPUFA,change_2010_2021,201,-0.20732968819269987,estimated
+LifestyleDiets,LowPhysicalActivity,level_2021,201,-0.15767843948573965,estimated
+LifestyleDiets,LowPhysicalActivity,change_2010_2021,201,0.11422787054824887,estimated
+LifestyleDiets,LowVegetable,level_2021,201,0.1847007536574553,estimated
+LifestyleDiets,LowVegetable,change_2010_2021,201,-0.09594354957883848,estimated
+LifestyleDiets,MUFA,level_2021,178,0.01826088541050654,estimated
+LifestyleDiets,MUFA,change_2010_2021,176,-0.018151134517237922,estimated
+LifestyleDiets,Magnesium,level_2021,179,0.06880133334661029,estimated
+LifestyleDiets,Magnesium,change_2010_2021,177,0.11447400866814163,estimated
+LifestyleDiets,Maize,level_2021,175,0.11394760412001792,estimated
+LifestyleDiets,Maize,change_2010_2021,167,0.0036639285971945957,estimated
+LifestyleDiets,Mangoes,level_2021,166,-0.13047088581597266,estimated
+LifestyleDiets,Mangoes,change_2010_2021,148,0.10213641115880093,estimated
+LifestyleDiets,Meat,level_2021,179,-0.18432206825378009,estimated
+LifestyleDiets,Meat,change_2010_2021,172,-0.011624369432790202,estimated
+LifestyleDiets,Melonseed,level_2021,142,0.05953968154219799,estimated
+LifestyleDiets,Melonseed,change_2010_2021,68,0.28429716811415745,estimated
+LifestyleDiets,Milk,level_2021,179,-0.2747800669347087,estimated
+LifestyleDiets,Milk,change_2010_2021,172,0.12843658060607127,estimated
+LifestyleDiets,MushroomsTruffles,level_2021,170,-0.12174654158430827,estimated
+LifestyleDiets,MushroomsTruffles,change_2010_2021,146,-0.016191034644759326,estimated
+LifestyleDiets,NewBornCare,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,NewBornCare,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,NoHandwashFacility,level_2021,201,0.25268065612531404,estimated
+LifestyleDiets,NoHandwashFacility,change_2010_2021,201,0.15412147184867742,estimated
+LifestyleDiets,Nutmeg,level_2021,177,-0.2503127965964571,estimated
+LifestyleDiets,Nutmeg,change_2010_2021,153,0.08967819673323464,estimated
+LifestyleDiets,Nuts,level_2021,179,-0.11480970016529618,estimated
+LifestyleDiets,Nuts,change_2010_2021,171,0.35123239014087887,estimated
+LifestyleDiets,OilFats,level_2021,179,-0.19448778821576335,estimated
+LifestyleDiets,OilFats,change_2010_2021,172,0.23031769503069408,estimated
+LifestyleDiets,Okra,level_2021,57,-0.0985607848496697,estimated
+LifestyleDiets,Okra,change_2010_2021,40,,insufficient coverage or variation
+LifestyleDiets,OnionsDry,level_2021,170,-0.05541744753176575,estimated
+LifestyleDiets,OnionsDry,change_2010_2021,163,-0.25179594964022045,estimated
+LifestyleDiets,OnionsGreen,level_2021,109,0.13369406557752633,estimated
+LifestyleDiets,OnionsGreen,change_2010_2021,83,-0.06286297667831056,estimated
+LifestyleDiets,OnlyBreastFeed,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,OnlyBreastFeed,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Oranges,level_2021,178,-0.1957968822167858,estimated
+LifestyleDiets,Oranges,change_2010_2021,171,-0.015556796889113862,estimated
+LifestyleDiets,OtherBeansGreen,level_2021,171,-0.1986340013279004,estimated
+LifestyleDiets,OtherBeansGreen,change_2010_2021,152,0.15211003498454828,estimated
+LifestyleDiets,OtherBerries,level_2021,153,-0.16191693721512243,estimated
+LifestyleDiets,OtherBerries,change_2010_2021,126,0.05505738480861054,estimated
+LifestyleDiets,OtherCitrus,level_2021,156,-0.1552608330183267,estimated
+LifestyleDiets,OtherCitrus,change_2010_2021,140,0.2060021009344854,estimated
+LifestyleDiets,OtherSpices,level_2021,177,-0.2035451964856384,estimated
+LifestyleDiets,OtherSpices,change_2010_2021,168,0.09639152103819133,estimated
+LifestyleDiets,OtherStoneFruits,level_2021,49,,insufficient coverage or variation
+LifestyleDiets,OtherStoneFruits,change_2010_2021,39,,insufficient coverage or variation
+LifestyleDiets,OtherTropFruits,level_2021,145,-0.07807554196107015,estimated
+LifestyleDiets,OtherTropFruits,change_2010_2021,125,0.08743085052889214,estimated
+LifestyleDiets,PUFA,level_2021,178,-0.027705152797178185,estimated
+LifestyleDiets,PUFA,change_2010_2021,176,-0.05119573371574932,estimated
+LifestyleDiets,Papayas,level_2021,158,-0.18194937421909538,estimated
+LifestyleDiets,Papayas,change_2010_2021,137,0.04331271340885345,estimated
+LifestyleDiets,PeachesNectarines,level_2021,172,-0.13608720266326096,estimated
+LifestyleDiets,PeachesNectarines,change_2010_2021,148,-0.1635543796439828,estimated
+LifestyleDiets,Pears,level_2021,176,-0.20655497411387017,estimated
+LifestyleDiets,Pears,change_2010_2021,160,-0.10774655985109967,estimated
+LifestyleDiets,PeasGreen,level_2021,165,-0.12930953225606434,estimated
+LifestyleDiets,PeasGreen,change_2010_2021,145,-0.08099376870074425,estimated
+LifestyleDiets,Pepper,level_2021,179,-0.14227154897654265,estimated
+LifestyleDiets,Pepper,change_2010_2021,168,0.09148902091243749,estimated
+LifestyleDiets,Persimmons,level_2021,145,-0.11115887066213767,estimated
+LifestyleDiets,Persimmons,change_2010_2021,77,0.012453666849489616,estimated
+LifestyleDiets,Phosphorus,level_2021,179,-0.15222915609793403,estimated
+LifestyleDiets,Phosphorus,change_2010_2021,177,0.11317106320912643,estimated
+LifestyleDiets,Pineapples,level_2021,170,-0.1439493153489802,estimated
+LifestyleDiets,Pineapples,change_2010_2021,156,0.05503849079325204,estimated
+LifestyleDiets,Pistachios,level_2021,170,-0.11928199739613977,estimated
+LifestyleDiets,Pistachios,change_2010_2021,137,0.08268981239086527,estimated
+LifestyleDiets,Plantains,level_2021,153,-0.05097347419668053,estimated
+LifestyleDiets,Plantains,change_2010_2021,115,0.06933060306896481,estimated
+LifestyleDiets,PlumsSloes,level_2021,168,-0.20941698447823673,estimated
+LifestyleDiets,PlumsSloes,change_2010_2021,147,-0.02277745715118593,estimated
+LifestyleDiets,PolluteFuelCooking,level_2021,192,0.3405972973823765,estimated
+LifestyleDiets,PolluteFuelCooking,change_2010_2021,192,0.1651810193327276,estimated
+LifestyleDiets,PomelosGrapefruits,level_2021,172,-0.2659057401662517,estimated
+LifestyleDiets,PomelosGrapefruits,change_2010_2021,152,-0.0733838211764791,estimated
+LifestyleDiets,Pork,level_2021,178,-0.11716760982528356,estimated
+LifestyleDiets,Pork,change_2010_2021,168,0.020683498187588096,estimated
+LifestyleDiets,Potassium,level_2021,179,-0.07725934330247722,estimated
+LifestyleDiets,Potassium,change_2010_2021,177,0.029243426694337032,estimated
+LifestyleDiets,Poultry,level_2021,179,-0.33149415186324355,estimated
+LifestyleDiets,Poultry,change_2010_2021,172,0.17277364671256037,estimated
+LifestyleDiets,Protein,level_2021,179,-0.20209592898194595,estimated
+LifestyleDiets,Protein,change_2010_2021,177,0.10836707102226259,estimated
+LifestyleDiets,Pulses,level_2021,179,-0.06018609575751781,estimated
+LifestyleDiets,Pulses,change_2010_2021,172,0.01684466471639927,estimated
+LifestyleDiets,Pumpkins,level_2021,163,-0.25650047269448456,estimated
+LifestyleDiets,Pumpkins,change_2010_2021,130,0.1826614100762009,estimated
+LifestyleDiets,Quinces,level_2021,118,-0.40358901521569807,estimated
+LifestyleDiets,Quinces,change_2010_2021,87,0.10092576052848985,estimated
+LifestyleDiets,Quinoa,level_2021,160,-0.28879529970205514,estimated
+LifestyleDiets,Quinoa,change_2010_2021,68,0.20648284880684598,estimated
+LifestyleDiets,Raspberries,level_2021,106,-0.282677543330415,estimated
+LifestyleDiets,Raspberries,change_2010_2021,76,0.05695345173246849,estimated
+LifestyleDiets,Rice,level_2021,179,0.20600087878978093,estimated
+LifestyleDiets,Rice,change_2010_2021,172,-0.08737497730075963,estimated
+LifestyleDiets,SFA,level_2021,178,-0.0041278407894058304,estimated
+LifestyleDiets,SFA,change_2010_2021,176,-0.03823382798135745,estimated
+LifestyleDiets,Seafood,level_2021,179,-0.03199213273910405,estimated
+LifestyleDiets,Seafood,change_2010_2021,172,-0.06563087379694026,estimated
+LifestyleDiets,SecondhandSmoke,level_2021,201,0.049358652283138765,estimated
+LifestyleDiets,SecondhandSmoke,change_2010_2021,201,-0.10749519728092212,estimated
+LifestyleDiets,Selenium,level_2021,178,-0.06277380492361147,estimated
+LifestyleDiets,Selenium,change_2010_2021,176,-0.05223873502858486,estimated
+LifestyleDiets,SleepTime,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,SleepTime,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Smoking,level_2021,201,-0.15931284173193438,estimated
+LifestyleDiets,Smoking,change_2010_2021,201,-0.18435791340328062,estimated
+LifestyleDiets,Sodium,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,Sodium,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,SourCherries,level_2021,121,-0.14657476805651273,estimated
+LifestyleDiets,SourCherries,change_2010_2021,77,-0.08846324396761297,estimated
+LifestyleDiets,Spinach,level_2021,154,-0.21910271723170424,estimated
+LifestyleDiets,Spinach,change_2010_2021,125,0.12336386876346243,estimated
+LifestyleDiets,SportsTime,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,SportsTime,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,StarchyRoots,level_2021,179,0.0810139983962189,estimated
+LifestyleDiets,StarchyRoots,change_2010_2021,172,-0.0759487103293925,estimated
+LifestyleDiets,Strawberries,level_2021,170,-0.19817619672551887,estimated
+LifestyleDiets,Strawberries,change_2010_2021,142,0.20755167048948112,estimated
+LifestyleDiets,Sugar,level_2021,179,-0.37351704224468013,estimated
+LifestyleDiets,Sugar,change_2010_2021,172,-0.09308109057829292,estimated
+LifestyleDiets,SugarBeverages,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,SugarBeverages,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Tangerines,level_2021,174,-0.17502250188736046,estimated
+LifestyleDiets,Tangerines,change_2010_2021,150,0.09744063464681348,estimated
+LifestyleDiets,TeaLeaves,level_2021,178,0.0697051169906649,estimated
+LifestyleDiets,TeaLeaves,change_2010_2021,171,-0.07217033399803967,estimated
+LifestyleDiets,Tobacco,level_2021,201,-0.03565981971331461,estimated
+LifestyleDiets,Tobacco,change_2010_2021,201,-0.11792522535835673,estimated
+LifestyleDiets,TobaccoSmoking,level_2021,164,-0.11234078099193329,estimated
+LifestyleDiets,TobaccoSmoking,change_2010_2021,164,-0.17729085451096363,estimated
+LifestyleDiets,TobaccoUse,level_2021,164,-0.14623147473601045,estimated
+LifestyleDiets,TobaccoUse,change_2010_2021,164,-0.1401604527885547,estimated
+LifestyleDiets,Tomatoes,level_2021,177,-0.13044581629231367,estimated
+LifestyleDiets,Tomatoes,change_2010_2021,169,-0.07638871627626787,estimated
+LifestyleDiets,UnsafeSanitation,level_2021,201,0.27986847938525194,estimated
+LifestyleDiets,UnsafeSanitation,change_2010_2021,201,0.07048766070636915,estimated
+LifestyleDiets,UnsafeWaterSource,level_2021,201,0.2643520023644156,estimated
+LifestyleDiets,UnsafeWaterSource,change_2010_2021,201,0.13320526082458992,estimated
+LifestyleDiets,VegitableOils,level_2021,179,-0.21630061740248258,estimated
+LifestyleDiets,VegitableOils,change_2010_2021,172,0.04713780097884718,estimated
+LifestyleDiets,Vegitables,level_2021,179,-0.10395157860721262,estimated
+LifestyleDiets,Vegitables,change_2010_2021,172,-0.09806494976897488,estimated
+LifestyleDiets,VitA,level_2021,179,-0.11174149892616157,estimated
+LifestyleDiets,VitA,change_2010_2021,177,-0.044547239944075216,estimated
+LifestyleDiets,VitADeficiency,level_2021,201,0.31536426777006066,estimated
+LifestyleDiets,VitADeficiency,change_2010_2021,201,0.33238510418206,estimated
+LifestyleDiets,VitB1,level_2021,179,-0.013642681940084042,estimated
+LifestyleDiets,VitB1,change_2010_2021,177,-0.01912889730960057,estimated
+LifestyleDiets,VitB12,level_2021,178,-0.028651953782312962,estimated
+LifestyleDiets,VitB12,change_2010_2021,176,-0.044168641998958244,estimated
+LifestyleDiets,VitB6,level_2021,178,-0.02434579661934096,estimated
+LifestyleDiets,VitB6,change_2010_2021,176,-0.10723052166497786,estimated
+LifestyleDiets,VitC,level_2021,179,-0.043464591696907424,estimated
+LifestyleDiets,VitC,change_2010_2021,177,0.021878650901490593,estimated
+LifestyleDiets,Walnuts,level_2021,141,-0.12400271550109189,estimated
+LifestyleDiets,Walnuts,change_2010_2021,106,-0.014211803263707617,estimated
+LifestyleDiets,Watermelons,level_2021,170,-0.07112692067233958,estimated
+LifestyleDiets,Watermelons,change_2010_2021,150,0.07815552063725471,estimated
+LifestyleDiets,Wheat,level_2021,179,-0.27265499131672,estimated
+LifestyleDiets,Wheat,change_2010_2021,172,-0.10630083745457203,estimated
+LifestyleDiets,WorkTime,level_2021,0,,insufficient coverage or variation
+LifestyleDiets,WorkTime,change_2010_2021,0,,insufficient coverage or variation
+LifestyleDiets,Yoghurt,level_2021,117,-0.24492701167233769,estimated
+LifestyleDiets,Yoghurt,change_2010_2021,71,0.15261193851646446,estimated
+LifestyleDiets,YoungChildrenVitASupplement,level_2021,54,-0.07661798887749773,estimated
+LifestyleDiets,YoungChildrenVitASupplement,change_2010_2021,51,0.19489013706641461,estimated
+LifestyleDiets,Zinc,level_2021,179,-0.01999376470056541,estimated
+LifestyleDiets,Zinc,change_2010_2021,177,0.07015563872938994,estimated
+LifestyleDiets,ZincDeficiency,level_2021,201,-0.01876607063691444,estimated
+LifestyleDiets,ZincDeficiency,change_2010_2021,201,0.07429141421604847,estimated
+Physiology,BMI,level_2021,0,,insufficient coverage or variation
+Physiology,BMI,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL,level_2021,0,,insufficient coverage or variation
+Physiology,CL,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL20_24,level_2021,0,,insufficient coverage or variation
+Physiology,CL20_24,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL25_29,level_2021,0,,insufficient coverage or variation
+Physiology,CL25_29,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL30_34,level_2021,0,,insufficient coverage or variation
+Physiology,CL30_34,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL35_39,level_2021,0,,insufficient coverage or variation
+Physiology,CL35_39,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL40_44,level_2021,0,,insufficient coverage or variation
+Physiology,CL40_44,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL45_49,level_2021,0,,insufficient coverage or variation
+Physiology,CL45_49,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL50_54,level_2021,0,,insufficient coverage or variation
+Physiology,CL50_54,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL55_59,level_2021,0,,insufficient coverage or variation
+Physiology,CL55_59,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL60_64,level_2021,0,,insufficient coverage or variation
+Physiology,CL60_64,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL65_69,level_2021,0,,insufficient coverage or variation
+Physiology,CL65_69,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL70_74,level_2021,0,,insufficient coverage or variation
+Physiology,CL70_74,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL75_79,level_2021,0,,insufficient coverage or variation
+Physiology,CL75_79,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL80_84,level_2021,0,,insufficient coverage or variation
+Physiology,CL80_84,change_2010_2021,0,,insufficient coverage or variation
+Physiology,CL85,level_2021,0,,insufficient coverage or variation
+Physiology,CL85,change_2010_2021,0,,insufficient coverage or variation
+Physiology,ChildGrowthFailure,level_2021,201,0.25309147332643717,estimated
+Physiology,ChildGrowthFailure,change_2010_2021,201,0.3207979902467859,estimated
+Physiology,ChildMaternalMalnutrition,level_2021,201,0.14294960839367518,estimated
+Physiology,ChildMaternalMalnutrition,change_2010_2021,201,-0.00900251219151766,estimated
+Physiology,ChildOverweight,level_2021,0,,insufficient coverage or variation
+Physiology,ChildOverweight,change_2010_2021,0,,insufficient coverage or variation
+Physiology,ChildStunting,level_2021,201,0.257412442736811,estimated
+Physiology,ChildStunting,change_2010_2021,201,0.2952711689079356,estimated
+Physiology,ChildUnderweight,level_2021,201,0.2562760455149993,estimated
+Physiology,ChildUnderweight,change_2010_2021,201,0.30518989212354075,estimated
+Physiology,ChildWasting,level_2021,201,0.18794000295551944,estimated
+Physiology,ChildWasting,change_2010_2021,201,0.31409487217378457,estimated
+Physiology,DBP,level_2021,0,,insufficient coverage or variation
+Physiology,DBP,change_2010_2021,0,,insufficient coverage or variation
+Physiology,DiscontinuedBreastFeed,level_2021,201,-0.2674700753657455,estimated
+Physiology,DiscontinuedBreastFeed,change_2010_2021,201,0.05980789123688489,estimated
+Physiology,FBG,level_2021,0,,insufficient coverage or variation
+Physiology,FBG,change_2010_2021,0,,insufficient coverage or variation
+Physiology,FemaleHeight,level_2021,0,,insufficient coverage or variation
+Physiology,FemaleHeight,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP,level_2021,0,,insufficient coverage or variation
+Physiology,HBP,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP30_34,level_2021,0,,insufficient coverage or variation
+Physiology,HBP30_34,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP35_39,level_2021,0,,insufficient coverage or variation
+Physiology,HBP35_39,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP40_44,level_2021,0,,insufficient coverage or variation
+Physiology,HBP40_44,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP45_49,level_2021,0,,insufficient coverage or variation
+Physiology,HBP45_49,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP50_54,level_2021,0,,insufficient coverage or variation
+Physiology,HBP50_54,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP55_59,level_2021,0,,insufficient coverage or variation
+Physiology,HBP55_59,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP60_64,level_2021,0,,insufficient coverage or variation
+Physiology,HBP60_64,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP65_69,level_2021,0,,insufficient coverage or variation
+Physiology,HBP65_69,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP70_74,level_2021,0,,insufficient coverage or variation
+Physiology,HBP70_74,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HBP75_79,level_2021,0,,insufficient coverage or variation
+Physiology,HBP75_79,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL,level_2021,0,,insufficient coverage or variation
+Physiology,HDL,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL20_24,level_2021,0,,insufficient coverage or variation
+Physiology,HDL20_24,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL25_29,level_2021,0,,insufficient coverage or variation
+Physiology,HDL25_29,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL30_34,level_2021,0,,insufficient coverage or variation
+Physiology,HDL30_34,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL35_39,level_2021,0,,insufficient coverage or variation
+Physiology,HDL35_39,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL40_44,level_2021,0,,insufficient coverage or variation
+Physiology,HDL40_44,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL45_49,level_2021,0,,insufficient coverage or variation
+Physiology,HDL45_49,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL50_54,level_2021,0,,insufficient coverage or variation
+Physiology,HDL50_54,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL55_59,level_2021,0,,insufficient coverage or variation
+Physiology,HDL55_59,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL60_64,level_2021,0,,insufficient coverage or variation
+Physiology,HDL60_64,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL65_69,level_2021,0,,insufficient coverage or variation
+Physiology,HDL65_69,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL70_74,level_2021,0,,insufficient coverage or variation
+Physiology,HDL70_74,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL75_79,level_2021,0,,insufficient coverage or variation
+Physiology,HDL75_79,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL80_84,level_2021,0,,insufficient coverage or variation
+Physiology,HDL80_84,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HDL85,level_2021,0,,insufficient coverage or variation
+Physiology,HDL85,change_2010_2021,0,,insufficient coverage or variation
+Physiology,HighBMI,level_2021,201,-0.19358504507167135,estimated
+Physiology,HighBMI,change_2010_2021,201,0.12032067385843064,estimated
+Physiology,HighFBG,level_2021,201,-0.18468449830057632,estimated
+Physiology,HighFBG,change_2010_2021,201,0.2813344170237919,estimated
+Physiology,HighLDL,level_2021,201,-0.29050391606324816,estimated
+Physiology,HighLDL,change_2010_2021,201,0.05037387320821634,estimated
+Physiology,HighSBP,level_2021,201,0.11856657307521798,estimated
+Physiology,HighSBP,change_2010_2021,201,0.010376828727648885,estimated
+Physiology,IQ,level_2021,0,,insufficient coverage or variation
+Physiology,IQ,change_2010_2021,0,,insufficient coverage or variation
+Physiology,KidneyDysfuction,level_2021,201,0.2092788532584602,estimated
+Physiology,KidneyDysfuction,change_2010_2021,201,0.08225062804787943,estimated
+Physiology,LDL,level_2021,0,,insufficient coverage or variation
+Physiology,LDL,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL20_24,level_2021,0,,insufficient coverage or variation
+Physiology,LDL20_24,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL25_29,level_2021,0,,insufficient coverage or variation
+Physiology,LDL25_29,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL30_34,level_2021,0,,insufficient coverage or variation
+Physiology,LDL30_34,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL35_39,level_2021,0,,insufficient coverage or variation
+Physiology,LDL35_39,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL40_44,level_2021,0,,insufficient coverage or variation
+Physiology,LDL40_44,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL45_49,level_2021,0,,insufficient coverage or variation
+Physiology,LDL45_49,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL50_54,level_2021,0,,insufficient coverage or variation
+Physiology,LDL50_54,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL55_59,level_2021,0,,insufficient coverage or variation
+Physiology,LDL55_59,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL60_64,level_2021,0,,insufficient coverage or variation
+Physiology,LDL60_64,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL65_69,level_2021,0,,insufficient coverage or variation
+Physiology,LDL65_69,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL70_74,level_2021,0,,insufficient coverage or variation
+Physiology,LDL70_74,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL75_79,level_2021,0,,insufficient coverage or variation
+Physiology,LDL75_79,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL80_84,level_2021,0,,insufficient coverage or variation
+Physiology,LDL80_84,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LDL85,level_2021,0,,insufficient coverage or variation
+Physiology,LDL85,change_2010_2021,0,,insufficient coverage or variation
+Physiology,LowBirthweight,level_2021,201,-0.14597901581202896,estimated
+Physiology,LowBirthweight,change_2010_2021,201,0.23210285207625242,estimated
+Physiology,LowBoneMineralDensity,level_2021,201,0.39029998522240283,estimated
+Physiology,LowBoneMineralDensity,change_2010_2021,201,-0.06280626570119699,estimated
+Physiology,MaleHeight,level_2021,0,,insufficient coverage or variation
+Physiology,MaleHeight,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Malnutrition,level_2021,0,,insufficient coverage or variation
+Physiology,Malnutrition,change_2010_2021,0,,insufficient coverage or variation
+Physiology,NonExclusiveBreastFeed,level_2021,201,-0.2077050391606325,estimated
+Physiology,NonExclusiveBreastFeed,change_2010_2021,201,0.27003251071375795,estimated
+Physiology,Obese,level_2021,197,-0.24138829505036907,estimated
+Physiology,Obese,change_2010_2021,197,0.21479583988648532,estimated
+Physiology,Obese10_14,level_2021,0,,insufficient coverage or variation
+Physiology,Obese10_14,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese15_19,level_2021,0,,insufficient coverage or variation
+Physiology,Obese15_19,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese20_24,level_2021,0,,insufficient coverage or variation
+Physiology,Obese20_24,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese25_29,level_2021,0,,insufficient coverage or variation
+Physiology,Obese25_29,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese2_4,level_2021,0,,insufficient coverage or variation
+Physiology,Obese2_4,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese30_34,level_2021,0,,insufficient coverage or variation
+Physiology,Obese30_34,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese35_39,level_2021,0,,insufficient coverage or variation
+Physiology,Obese35_39,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese40_44,level_2021,0,,insufficient coverage or variation
+Physiology,Obese40_44,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese45_49,level_2021,0,,insufficient coverage or variation
+Physiology,Obese45_49,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese50_54,level_2021,0,,insufficient coverage or variation
+Physiology,Obese50_54,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese55_59,level_2021,0,,insufficient coverage or variation
+Physiology,Obese55_59,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese5_9,level_2021,0,,insufficient coverage or variation
+Physiology,Obese5_9,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese60_64,level_2021,0,,insufficient coverage or variation
+Physiology,Obese60_64,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese65_69,level_2021,0,,insufficient coverage or variation
+Physiology,Obese65_69,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese70_74,level_2021,0,,insufficient coverage or variation
+Physiology,Obese70_74,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese75_79,level_2021,0,,insufficient coverage or variation
+Physiology,Obese75_79,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Obese80,level_2021,0,,insufficient coverage or variation
+Physiology,Obese80,change_2010_2021,0,,insufficient coverage or variation
+Physiology,SBP,level_2021,0,,insufficient coverage or variation
+Physiology,SBP,change_2010_2021,0,,insufficient coverage or variation
+Physiology,ShortGestation,level_2021,201,-0.18878084823407715,estimated
+Physiology,ShortGestation,change_2010_2021,201,0.21947096202157532,estimated
+Physiology,TreatedHBP,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP30_34,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP30_34,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP35_39,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP35_39,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP40_44,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP40_44,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP45_49,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP45_49,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP50_54,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP50_54,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP55_59,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP55_59,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP60_64,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP60_64,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP65_69,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP65_69,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP70_74,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP70_74,change_2010_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP75_79,level_2021,0,,insufficient coverage or variation
+Physiology,TreatedHBP75_79,change_2010_2021,0,,insufficient coverage or variation
+Physiology,Underweight,level_2021,197,0.20282750848378117,estimated
+Physiology,Underweight,change_2010_2021,197,0.21263290733921628,estimated
+Physiology,UntrStg2HBP,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP30_34,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP30_34,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP35_39,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP35_39,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP40_44,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP40_44,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP45_49,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP45_49,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP50_54,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP50_54,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP55_59,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP55_59,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP60_64,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP60_64,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP65_69,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP65_69,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP70_74,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP70_74,change_2010_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP75_79,level_2021,0,,insufficient coverage or variation
+Physiology,UntrStg2HBP75_79,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,Aerosol,level_2021,201,0.1735628786759273,estimated
+SocialEconomicsEnvironment,Aerosol,change_2010_2021,201,0.14161075809073442,estimated
+SocialEconomicsEnvironment,African,level_2021,91,-0.05806006739414889,estimated
+SocialEconomicsEnvironment,African,change_2010_2021,91,-0.07438525838993913,estimated
+SocialEconomicsEnvironment,Age0_24,level_2021,201,0.31804492389537464,estimated
+SocialEconomicsEnvironment,Age0_24,change_2010_2021,201,-0.21144820452194474,estimated
+SocialEconomicsEnvironment,Age25_64,level_2021,201,-0.30270282252105807,estimated
+SocialEconomicsEnvironment,Age25_64,change_2010_2021,201,0.03734003251071376,estimated
+SocialEconomicsEnvironment,Age65,level_2021,201,-0.36247524752475246,estimated
+SocialEconomicsEnvironment,Age65,change_2010_2021,201,0.317450864489434,estimated
+SocialEconomicsEnvironment,AirPollution,level_2021,201,0.3228712871287129,estimated
+SocialEconomicsEnvironment,AirPollution,change_2010_2021,201,0.0009620215752918575,estimated
+SocialEconomicsEnvironment,AmbientO3Pollution,level_2021,201,0.18133293926407565,estimated
+SocialEconomicsEnvironment,AmbientO3Pollution,change_2010_2021,201,-0.21901285650953156,estimated
+SocialEconomicsEnvironment,AmbientPMPollution,level_2021,201,-0.11220481749667503,estimated
+SocialEconomicsEnvironment,AmbientPMPollution,change_2010_2021,201,-0.17653613122506281,estimated
+SocialEconomicsEnvironment,American,level_2021,91,-0.27668557541522326,estimated
+SocialEconomicsEnvironment,American,change_2010_2021,91,0.12019795934789863,estimated
+SocialEconomicsEnvironment,Asian,level_2021,91,0.1858428745505194,estimated
+SocialEconomicsEnvironment,Asian,change_2010_2021,91,-0.036612015144209066,estimated
+SocialEconomicsEnvironment,BlackCarbonAerosol,level_2021,201,0.21643859908378899,estimated
+SocialEconomicsEnvironment,BlackCarbonAerosol,change_2010_2021,201,0.1621974286980937,estimated
+SocialEconomicsEnvironment,CO,level_2021,201,0.17381409782769322,estimated
+SocialEconomicsEnvironment,CO,change_2010_2021,201,-0.06462243239249298,estimated
+SocialEconomicsEnvironment,ChildbearingAge,level_2021,201,0.05733498744284984,estimated
+SocialEconomicsEnvironment,ChildbearingAge,change_2010_2021,201,0.2934899665339479,estimated
+SocialEconomicsEnvironment,CloudCover,level_2021,201,-0.04141126052903798,estimated
+SocialEconomicsEnvironment,CloudCover,change_2010_2021,201,-0.11195212058519285,estimated
+SocialEconomicsEnvironment,DiurnalTemperatureRange,level_2021,201,0.13657898625683465,estimated
+SocialEconomicsEnvironment,DiurnalTemperatureRange,change_2010_2021,201,-0.04820527863354793,estimated
+SocialEconomicsEnvironment,DustAerosol,level_2021,201,0.0781542781143786,estimated
+SocialEconomicsEnvironment,DustAerosol,change_2010_2021,201,0.11217082902320083,estimated
+SocialEconomicsEnvironment,DustAerosol055,level_2021,201,0.08013743165361312,estimated
+SocialEconomicsEnvironment,DustAerosol055,change_2010_2021,201,0.03341658046401655,estimated
+SocialEconomicsEnvironment,DustAerosol09,level_2021,201,0.07845130781734891,estimated
+SocialEconomicsEnvironment,DustAerosol09,change_2010_2021,201,0.01842323038273977,estimated
+SocialEconomicsEnvironment,DustAerosol20,level_2021,201,0.10215682804671454,estimated
+SocialEconomicsEnvironment,DustAerosol20,change_2010_2021,201,0.0053834786463721,estimated
+SocialEconomicsEnvironment,EducationYear,level_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,EducationYear,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,Elevation,level_2021,173,0.044221739110280864,estimated
+SocialEconomicsEnvironment,Elevation,change_2010_2021,173,-0.05796802499408987,estimated
+SocialEconomicsEnvironment,EnvironmentalPerformanceIdx,level_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,EnvironmentalPerformanceIdx,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,Ethane,level_2021,201,0.21191222107285357,estimated
+SocialEconomicsEnvironment,Ethane,change_2010_2021,201,0.046871582680656124,estimated
+SocialEconomicsEnvironment,European,level_2021,91,-0.3047235271669191,estimated
+SocialEconomicsEnvironment,European,change_2010_2021,91,-0.11994857380846737,estimated
+SocialEconomicsEnvironment,FertilityRate,level_2021,201,0.3338303553912903,estimated
+SocialEconomicsEnvironment,FertilityRate,change_2010_2021,201,0.14914845723383724,estimated
+SocialEconomicsEnvironment,FoodInsecurity,level_2021,148,0.22476314931927235,estimated
+SocialEconomicsEnvironment,FoodInsecurity,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,ForestArea,level_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,ForestArea,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,Formaldehyde,level_2021,201,0.14005763262893453,estimated
+SocialEconomicsEnvironment,Formaldehyde,change_2010_2021,201,0.01979902467858726,estimated
+SocialEconomicsEnvironment,FrostDayFrequency,level_2021,201,-0.10229011488309941,estimated
+SocialEconomicsEnvironment,FrostDayFrequency,change_2010_2021,201,-0.05076691886181586,estimated
+SocialEconomicsEnvironment,GDPPerCapita,level_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,GDPPerCapita,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,GenderDevelopmentIdx,level_2021,178,-0.25527681607945124,estimated
+SocialEconomicsEnvironment,GenderDevelopmentIdx,change_2010_2021,166,-0.23468092131360885,estimated
+SocialEconomicsEnvironment,GenderInequalityIdx,level_2021,164,0.19868021728524404,estimated
+SocialEconomicsEnvironment,GenderInequalityIdx,change_2010_2021,154,-0.17003525778492906,estimated
+SocialEconomicsEnvironment,GiniIdx,level_2021,164,0.0678247384816291,estimated
+SocialEconomicsEnvironment,GiniIdx,change_2010_2021,164,-0.060132489205707566,estimated
+SocialEconomicsEnvironment,GlobalHungerIdx,level_2021,125,0.3728644545550572,estimated
+SocialEconomicsEnvironment,GlobalHungerIdx,change_2010_2021,125,0.23122937709332084,estimated
+SocialEconomicsEnvironment,HighTemperatureExposure,level_2021,201,0.14491207329688194,estimated
+SocialEconomicsEnvironment,HighTemperatureExposure,change_2010_2021,201,0.033254026895226836,estimated
+SocialEconomicsEnvironment,HumanDevelopmentIdx,level_2021,189,-0.27842607835984273,estimated
+SocialEconomicsEnvironment,HumanDevelopmentIdx,change_2010_2021,188,-0.21269376802877615,estimated
+SocialEconomicsEnvironment,HydrophilicBlackCarbonAerosol,level_2021,201,0.18133885030294075,estimated
+SocialEconomicsEnvironment,HydrophilicBlackCarbonAerosol,change_2010_2021,201,0.1706694251514704,estimated
+SocialEconomicsEnvironment,HydrophilicOrganicMatterAerosol,level_2021,201,0.14570119698537018,estimated
+SocialEconomicsEnvironment,HydrophilicOrganicMatterAerosol,change_2010_2021,201,0.0407374020984188,estimated
+SocialEconomicsEnvironment,HydrophobicBlackCarbonAerosol,level_2021,201,0.15734405264698767,estimated
+SocialEconomicsEnvironment,HydrophobicBlackCarbonAerosol,change_2010_2021,201,0.13348505055895202,estimated
+SocialEconomicsEnvironment,HydrophobicOrganicMatterAerosol,level_2021,201,0.12843357470075367,estimated
+SocialEconomicsEnvironment,HydrophobicOrganicMatterAerosol,change_2010_2021,201,0.058290232008275454,estimated
+SocialEconomicsEnvironment,HydroxylRadical,level_2021,201,,insufficient coverage or variation
+SocialEconomicsEnvironment,HydroxylRadical,change_2010_2021,201,,insufficient coverage or variation
+SocialEconomicsEnvironment,InequalityAdjustedHDI,level_2021,163,-0.28103459507905426,estimated
+SocialEconomicsEnvironment,InequalityAdjustedHDI,change_2010_2021,108,-0.0596136121119084,estimated
+SocialEconomicsEnvironment,InfantMortalityRate,level_2021,201,0.28670322399263964,estimated
+SocialEconomicsEnvironment,InfantMortalityRate,change_2010_2021,201,0.29536807129013076,estimated
+SocialEconomicsEnvironment,Isoprene,level_2021,201,0.1566836474998009,estimated
+SocialEconomicsEnvironment,Isoprene,change_2010_2021,201,-0.01415784038676156,estimated
+SocialEconomicsEnvironment,LeafAreaIndexHighVegitation,level_2021,163,-0.016664726974468108,estimated
+SocialEconomicsEnvironment,LeafAreaIndexHighVegitation,change_2010_2021,163,-0.01328134958241198,estimated
+SocialEconomicsEnvironment,LeafAreaIndexLowVegitation,level_2021,169,-0.09493809358062753,estimated
+SocialEconomicsEnvironment,LeafAreaIndexLowVegitation,change_2010_2021,169,-0.08572920292377308,estimated
+SocialEconomicsEnvironment,LifeExpectancy,level_2021,201,-0.26851051740452453,estimated
+SocialEconomicsEnvironment,LifeExpectancy,change_2010_2021,201,-0.3615572205823344,estimated
+SocialEconomicsEnvironment,LongWavelengthRadiation,level_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,LongWavelengthRadiation,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,LowTemperatureExposure,level_2021,201,0.0698418797103591,estimated
+SocialEconomicsEnvironment,LowTemperatureExposure,change_2010_2021,201,0.058723215605142605,estimated
+SocialEconomicsEnvironment,MaximumTemperature,level_2021,201,0.21357026747450866,estimated
+SocialEconomicsEnvironment,MaximumTemperature,change_2010_2021,201,0.05252696911482193,estimated
+SocialEconomicsEnvironment,MedianAge,level_2021,201,-0.3345189892123541,estimated
+SocialEconomicsEnvironment,MedianAge,change_2010_2021,201,0.21823719390961618,estimated
+SocialEconomicsEnvironment,MedicalExpenditure,level_2021,187,-0.22788199325403088,estimated
+SocialEconomicsEnvironment,MedicalExpenditure,change_2010_2021,184,0.26054400801371574,estimated
+SocialEconomicsEnvironment,Methane,level_2021,201,-0.1652401359538939,estimated
+SocialEconomicsEnvironment,Methane,change_2010_2021,201,0.19119255209102998,estimated
+SocialEconomicsEnvironment,MiddleEastern,level_2021,91,-0.09011487551116437,estimated
+SocialEconomicsEnvironment,MiddleEastern,change_2010_2021,91,0.0035785853506798953,estimated
+SocialEconomicsEnvironment,MigrationRate,level_2021,201,-0.03485913151514926,estimated
+SocialEconomicsEnvironment,MigrationRate,change_2010_2021,201,0.13454706664696323,estimated
+SocialEconomicsEnvironment,MinimumTemperature,level_2021,201,0.15250775823851043,estimated
+SocialEconomicsEnvironment,MinimumTemperature,change_2010_2021,201,0.0707374020984188,estimated
+SocialEconomicsEnvironment,MixedRace,level_2021,91,-0.03916244291495811,estimated
+SocialEconomicsEnvironment,MixedRace,change_2010_2021,91,0.20281630708806736,estimated
+SocialEconomicsEnvironment,NO,level_2021,201,-0.06720900849162695,estimated
+SocialEconomicsEnvironment,NO,change_2010_2021,201,-0.07084036811178872,estimated
+SocialEconomicsEnvironment,NO2,level_2021,201,-0.09270430028077435,estimated
+SocialEconomicsEnvironment,NO2,change_2010_2021,201,-0.1205053938229644,estimated
+SocialEconomicsEnvironment,NightLight,level_2021,180,-0.10694568762410361,estimated
+SocialEconomicsEnvironment,NightLight,change_2010_2021,178,-0.27667940876385344,estimated
+SocialEconomicsEnvironment,NitricAcid,level_2021,201,-0.04219447317866116,estimated
+SocialEconomicsEnvironment,NitricAcid,change_2010_2021,201,0.009828579872912666,estimated
+SocialEconomicsEnvironment,O3,level_2021,201,-0.1316373577656273,estimated
+SocialEconomicsEnvironment,O3,change_2010_2021,201,0.10408009457662186,estimated
+SocialEconomicsEnvironment,OccuArsenic,level_2021,201,-0.2142057041525048,estimated
+SocialEconomicsEnvironment,OccuArsenic,change_2010_2021,201,-0.07934830796512489,estimated
+SocialEconomicsEnvironment,OccuAsbestos,level_2021,201,-0.2207817348899069,estimated
+SocialEconomicsEnvironment,OccuAsbestos,change_2010_2021,201,0.020762524013595393,estimated
+SocialEconomicsEnvironment,OccuAsthmagens,level_2021,201,0.21425594798285802,estimated
+SocialEconomicsEnvironment,OccuAsthmagens,change_2010_2021,201,-0.02026599674892863,estimated
+SocialEconomicsEnvironment,OccuBenzene,level_2021,201,-0.21939411851632926,estimated
+SocialEconomicsEnvironment,OccuBenzene,change_2010_2021,201,-0.05298211910743313,estimated
+SocialEconomicsEnvironment,OccuBeryllium,level_2021,201,0.0011482192995418946,estimated
+SocialEconomicsEnvironment,OccuBeryllium,change_2010_2021,201,0.01671050687158268,estimated
+SocialEconomicsEnvironment,OccuCadmium,level_2021,201,-0.046809516772572786,estimated
+SocialEconomicsEnvironment,OccuCadmium,change_2010_2021,201,-0.12633072262450126,estimated
+SocialEconomicsEnvironment,OccuCarcinogens,level_2021,201,-0.16794739175410078,estimated
+SocialEconomicsEnvironment,OccuCarcinogens,change_2010_2021,201,-0.12104034284025418,estimated
+SocialEconomicsEnvironment,OccuChromium,level_2021,201,-0.076898182355549,estimated
+SocialEconomicsEnvironment,OccuChromium,change_2010_2021,201,-0.171761489581794,estimated
+SocialEconomicsEnvironment,OccuDieselEngineExhaust,level_2021,201,-0.06560514260381262,estimated
+SocialEconomicsEnvironment,OccuDieselEngineExhaust,change_2010_2021,201,-0.16078912368848824,estimated
+SocialEconomicsEnvironment,OccuErgonomic,level_2021,201,0.30365302201861977,estimated
+SocialEconomicsEnvironment,OccuErgonomic,change_2010_2021,201,0.10577065169203488,estimated
+SocialEconomicsEnvironment,OccuFormaldeHyde,level_2021,201,-0.04612531402393971,estimated
+SocialEconomicsEnvironment,OccuFormaldeHyde,change_2010_2021,201,-0.2239145854883996,estimated
+SocialEconomicsEnvironment,OccuNickel,level_2021,201,-0.16322890498005022,estimated
+SocialEconomicsEnvironment,OccuNickel,change_2010_2021,201,-0.01724693364858874,estimated
+SocialEconomicsEnvironment,OccuNoise,level_2021,201,0.20126791783655978,estimated
+SocialEconomicsEnvironment,OccuNoise,change_2010_2021,201,-0.003978129156199202,estimated
+SocialEconomicsEnvironment,OccuPMGasFume,level_2021,201,0.2059479828579873,estimated
+SocialEconomicsEnvironment,OccuPMGasFume,change_2010_2021,201,-0.02054824885473622,estimated
+SocialEconomicsEnvironment,OccuPolycyclicAromaticHydrocarbons,level_2021,201,-0.09183389980789125,estimated
+SocialEconomicsEnvironment,OccuPolycyclicAromaticHydrocarbons,change_2010_2021,201,-0.14136249445840107,estimated
+SocialEconomicsEnvironment,OccuSilica,level_2021,201,-0.20917984335747009,estimated
+SocialEconomicsEnvironment,OccuSilica,change_2010_2021,201,0.059550761046253876,estimated
+SocialEconomicsEnvironment,OccuSulfuricAcid,level_2021,201,-0.07314319491650659,estimated
+SocialEconomicsEnvironment,OccuSulfuricAcid,change_2010_2021,201,-0.03333973695877051,estimated
+SocialEconomicsEnvironment,OccuTrichloroethylene,level_2021,201,-0.0634195359834491,estimated
+SocialEconomicsEnvironment,OccuTrichloroethylene,change_2010_2021,201,-0.17913403280626572,estimated
+SocialEconomicsEnvironment,Oceania,level_2021,91,0.22583265354144505,estimated
+SocialEconomicsEnvironment,Oceania,change_2010_2021,91,-0.15323953573432098,estimated
+SocialEconomicsEnvironment,OrganicMatterAerosol,level_2021,201,0.18930397517363678,estimated
+SocialEconomicsEnvironment,OrganicMatterAerosol,change_2010_2021,201,0.07630560070932466,estimated
+SocialEconomicsEnvironment,PM10,level_2021,201,0.18352445692330427,estimated
+SocialEconomicsEnvironment,PM10,change_2010_2021,201,0.05443032362937786,estimated
+SocialEconomicsEnvironment,PM25,level_2021,201,0.17928476429732526,estimated
+SocialEconomicsEnvironment,PM25,change_2010_2021,201,0.054329835968671504,estimated
+SocialEconomicsEnvironment,ParticulateMatterPollution,level_2021,201,0.32570858578395157,estimated
+SocialEconomicsEnvironment,ParticulateMatterPollution,change_2010_2021,201,0.020632481158563618,estimated
+SocialEconomicsEnvironment,PeroxyacetylNitrate,level_2021,201,0.04349046844983006,estimated
+SocialEconomicsEnvironment,PeroxyacetylNitrate,change_2010_2021,201,0.0844332791488104,estimated
+SocialEconomicsEnvironment,Population,level_2021,198,-0.0021140929999945894,estimated
+SocialEconomicsEnvironment,Population,change_2010_2021,198,-0.19009290414540014,estimated
+SocialEconomicsEnvironment,PopulationDensity,level_2021,198,-0.11069421867064905,estimated
+SocialEconomicsEnvironment,PopulationDensity,change_2010_2021,197,-0.1658944149879611,estimated
+SocialEconomicsEnvironment,PotentialEvapotranspiration,level_2021,194,0.10954953918470822,estimated
+SocialEconomicsEnvironment,PotentialEvapotranspiration,change_2010_2021,194,0.10762327784922732,estimated
+SocialEconomicsEnvironment,Precipitation,level_2021,201,0.034598788237032656,estimated
+SocialEconomicsEnvironment,Precipitation,change_2010_2021,201,-0.08743460913255505,estimated
+SocialEconomicsEnvironment,Propane,level_2021,201,0.0072971774789419245,estimated
+SocialEconomicsEnvironment,Propane,change_2010_2021,201,-0.09952416137136103,estimated
+SocialEconomicsEnvironment,RelativeHumidity,level_2021,201,-0.1853879119255209,estimated
+SocialEconomicsEnvironment,RelativeHumidity,change_2010_2021,201,-0.001958031624057928,estimated
+SocialEconomicsEnvironment,ResidentialRadon,level_2021,201,0.044585488399586225,estimated
+SocialEconomicsEnvironment,ResidentialRadon,change_2010_2021,201,-0.051502462298948844,estimated
+SocialEconomicsEnvironment,SO2,level_2021,201,-0.009148810403428402,estimated
+SocialEconomicsEnvironment,SO2,change_2010_2021,201,-0.17800650214275157,estimated
+SocialEconomicsEnvironment,SO2Precursor,level_2021,201,-0.22763706221368407,estimated
+SocialEconomicsEnvironment,SO2Precursor,change_2010_2021,201,0.27310329540416733,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol,level_2021,201,-0.24586818383330872,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol,change_2010_2021,201,0.29423969262597904,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol055,level_2021,201,-0.23247524752475252,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol055,change_2010_2021,201,0.26925373134328356,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol20,level_2021,201,-0.050905866706073596,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol20,change_2010_2021,201,-0.1857883848086301,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol5,level_2021,201,-0.22987143490468448,estimated
+SocialEconomicsEnvironment,SeaSaltAerosol5,change_2010_2021,201,0.16160189153243681,estimated
+SocialEconomicsEnvironment,SexRatio,level_2021,198,0.17815968011106134,estimated
+SocialEconomicsEnvironment,SexRatio,change_2010_2021,198,-0.08563893146705685,estimated
+SocialEconomicsEnvironment,ShortWavelengthRadiation,level_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,ShortWavelengthRadiation,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,SocioDemographicIdx,level_2021,201,-0.257778927146446,estimated
+SocialEconomicsEnvironment,SocioDemographicIdx,change_2010_2021,201,-0.10644746564208661,estimated
+SocialEconomicsEnvironment,SolarRadiation,level_2021,201,-0.008579872912664401,estimated
+SocialEconomicsEnvironment,SolarRadiation,change_2010_2021,201,-0.03167873503768287,estimated
+SocialEconomicsEnvironment,SpecificHumidity,level_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,SpecificHumidity,change_2010_2021,0,,insufficient coverage or variation
+SocialEconomicsEnvironment,SuboptimalTemperatureExposure,level_2021,201,0.14250184719964534,estimated
+SocialEconomicsEnvironment,SuboptimalTemperatureExposure,change_2010_2021,201,-0.022456036648440966,estimated
+SocialEconomicsEnvironment,SulphateAerosol,level_2021,201,0.05208955223880597,estimated
+SocialEconomicsEnvironment,SulphateAerosol,change_2010_2021,201,0.05735628786759273,estimated
+SocialEconomicsEnvironment,SulphateAerosolOD,level_2021,201,0.077560218708438,estimated
+SocialEconomicsEnvironment,SulphateAerosolOD,change_2010_2021,201,0.1298670016255357,estimated
+SocialEconomicsEnvironment,SurfacePressure,level_2021,201,-0.11634993350081278,estimated
+SocialEconomicsEnvironment,SurfacePressure,change_2010_2021,201,0.19412294960839369,estimated
+SocialEconomicsEnvironment,Temperature,level_2021,201,0.22060735924338704,estimated
+SocialEconomicsEnvironment,Temperature,change_2010_2021,201,0.06170681247229201,estimated
+SocialEconomicsEnvironment,UnemploymentRate,level_2021,181,-0.12368525036732878,estimated
+SocialEconomicsEnvironment,UnemploymentRate,change_2010_2021,181,-0.11172565923947139,estimated
+SocialEconomicsEnvironment,UniversalThermalClimateIndex,level_2021,201,0.21335155903650066,estimated
+SocialEconomicsEnvironment,UniversalThermalClimateIndex,change_2010_2021,201,0.042658489729569975,estimated
+SocialEconomicsEnvironment,Urbanization,level_2021,200,-0.18082037666732745,estimated
+SocialEconomicsEnvironment,Urbanization,change_2010_2021,200,-0.13608743834530898,estimated
+SocialEconomicsEnvironment,VaporPressure,level_2021,201,0.08860056154869218,estimated
+SocialEconomicsEnvironment,VaporPressure,change_2010_2021,201,0.02658933057484853,estimated
+SocialEconomicsEnvironment,WetDayFrequency,level_2021,201,-0.17347569085266737,estimated
+SocialEconomicsEnvironment,WetDayFrequency,change_2010_2021,201,-0.011700901433426926,estimated
+SocialEconomicsEnvironment,WindSpeed,level_2021,201,-0.15296586375055418,estimated
+SocialEconomicsEnvironment,WindSpeed,change_2010_2021,201,-0.05222255061327028,estimated

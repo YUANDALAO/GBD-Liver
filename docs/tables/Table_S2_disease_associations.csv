@@ -1,0 +1,235 @@
+contrast,disease,source_name,countries,rho,status,total_related_burden
+burden_2021,AF,Atrial fibrillation and flutter,201,-0.08635141126052905,estimated,False
+burden_2021,AGN,Acute glomerulonephritis,201,0.2970563026451899,estimated,False
+burden_2021,AlcoholUseDisorder,Alcohol use disorders,201,-0.13067090291118663,estimated,False
+burden_2021,Appendicitis,Appendicitis,201,0.017221811733412147,estimated,False
+burden_2021,Asbestosis,Asbestosis,201,0.3561415693808187,estimated,False
+burden_2021,Asthma,Asthma,201,0.3526806561253141,estimated,False
+burden_2021,BCNSCancer,Brain and central nervous system cancer,201,-0.24574848529629084,estimated,False
+burden_2021,BSkinDiseases,Bacterial skin diseases,201,-0.09203487512930399,estimated,False
+burden_2021,BladderCancer,Bladder cancer,201,-0.033426924782030444,estimated,False
+burden_2021,BreastCancer,Breast cancer,201,0.04154721442293484,estimated,False
+burden_2021,BurkittLymphoma,Burkitt lymphoma,201,0.1036515442589035,estimated,False
+burden_2021,CKD,Chronic kidney disease,201,0.21629673415102707,estimated,False
+burden_2021,CKD1,Chronic kidney disease due to diabetes mellitus type 1,201,0.03613713610166987,estimated,False
+burden_2021,CKD2,Chronic kidney disease due to diabetes mellitus type 2,201,0.04179252253583567,estimated,False
+burden_2021,CLD,Cirrhosis and other chronic liver diseases,201,0.31308408452785574,estimated,False
+burden_2021,CMY,Cardiomyopathy and myocarditis,201,0.1869676370622137,estimated,False
+burden_2021,COPD,Chronic obstructive pulmonary disease,201,0.25059258164622433,estimated,False
+burden_2021,COVID19,COVID-19,201,0.06897000147775972,estimated,False
+burden_2021,COVID19relatedOutcome,Other COVID-19 pandemic-related outcomes,201,0.1719299541894488,estimated,False
+burden_2021,CRD,Chronic respiratory diseases,201,0.28914881040342844,estimated,False
+burden_2021,CVD,Cardiovascular diseases,201,0.2676252401359539,estimated,False
+burden_2021,CervicalCancer,Cervical cancer,201,,sex-specific disease,False
+burden_2021,CoalWrkPneumoconiosis,Pneumoconiosis,201,0.38689374907640023,estimated,False
+burden_2021,ColonRectumCancer,Colon and rectum cancer,201,-0.18874833752031922,estimated,False
+burden_2021,Decubitusulcer,Decubitus ulcer,201,-0.16659376385399732,estimated,False
+burden_2021,Dementias,Alzheimer's disease and other dementias,201,0.27355992315649474,estimated,False
+burden_2021,Diabetes,Diabetes mellitus,201,0.18714792374759867,estimated,False
+burden_2021,DiarrhealDiseases,Diarrheal diseases,201,0.2778528151322595,estimated,False
+burden_2021,EMBIDisorders,"Endocrine, metabolic, blood, and immune disorders",201,-0.012249150288163145,estimated,False
+burden_2021,EatingDisorders,Eating disorders,201,-0.1726924782030442,estimated,False
+burden_2021,EctopicPregnancy,Ectopic pregnancy,201,,sex-specific disease,False
+burden_2021,EntericInfection,Enteric infections,201,0.2899512339293631,estimated,False
+burden_2021,EsophagealCancer,Esophageal cancer,201,0.2630619181321117,estimated,False
+burden_2021,EyeCancer,Eye cancer,201,0.17847051869366043,estimated,False
+burden_2021,GBTCancer,Gallbladder and biliary tract cancer,201,-0.30498448352297913,estimated,False
+burden_2021,GallBiliaryDiseases,Gallbladder and biliary diseases,201,0.3841214718486774,estimated,False
+burden_2021,GandD,Gastritis and duodenitis,201,0.22771095019949758,estimated,False
+burden_2021,HBV,Total burden related to hepatitis B,201,0.5731491059553717,estimated,True
+burden_2021,HCV,Total burden related to hepatitis C,201,0.49597162701344766,estimated,True
+burden_2021,HHD,Hypertensive heart disease,201,0.2109398551795478,estimated,False
+burden_2021,HIVandAIDS,HIV/AIDS,201,0.12835820895522387,estimated,False
+burden_2021,Hernia,"Inguinal, femoral, and abdominal hernia",201,0.11417762671789568,estimated,False
+burden_2021,HodgkinLymphoma,Hodgkin lymphoma,201,-0.16307078469040936,estimated,False
+burden_2021,IBD,Inflammatory bowel disease,201,0.23340623614600267,estimated,False
+burden_2021,ICH,Intracerebral hemorrhage,201,0.41259937934091917,estimated,False
+burden_2021,IHD,Ischemic heart disease,201,0.0979473917541008,estimated,False
+burden_2021,ILD,Interstitial lung disease and pulmonary sarcoidosis,201,-0.12629673415102705,estimated,False
+burden_2021,IdiopathicEpilepsy,Idiopathic epilepsy,201,0.17465642086596722,estimated,False
+burden_2021,IschemicStroke,Ischemic stroke,201,0.2629008423230383,estimated,False
+burden_2021,KidneyCancer,Kidney cancer,201,-0.2627279444362347,estimated,False
+burden_2021,LOCancer,Lip and oral cavity cancer,201,-0.02118073001329984,estimated,False
+burden_2021,LRI,Lower respiratory infections,201,0.3625949460617703,estimated,False
+burden_2021,LarynxCancer,Larynx cancer,201,-0.08990837889759126,estimated,False
+burden_2021,Leukemia,Leukemia,201,-0.2519284764297325,estimated,False
+burden_2021,LiverCancer,Liver cancer,0,,index outcome,False
+burden_2021,MBCNeoplasm,Malignant neoplasm of bone and articular cartilage,201,0.07999113344170238,estimated,False
+burden_2021,MDRTB,Multidrug-resistant tuberculosis without extensive drug resistance,201,0.3535037682872765,estimated,False
+burden_2021,MMHNeoplasm,"Myelodysplastic, myeloproliferative, and other hematopoietic neoplasms",201,-0.3716048470518694,estimated,False
+burden_2021,MSD,Musculoskeletal disorders,201,-0.2271346239101522,estimated,False
+burden_2021,MSM,Malignant skin melanoma,201,-0.14961578247376978,estimated,False
+burden_2021,Measles,Measles,201,0.4915754477244744,estimated,False
+burden_2021,MentalDisorders,Mental disorders,201,-0.1726924782030442,estimated,False
+burden_2021,Mesothelioma,Mesothelioma,201,0.012156051426038126,estimated,False
+burden_2021,MotorNeuronDisease,Motor neuron disease,201,-0.4146372099896557,estimated,False
+burden_2021,MultipleMyeloma,Multiple myeloma,201,-0.37870843800798,estimated,False
+burden_2021,MultipleSclerosis,Multiple sclerosis,201,-0.31418501551647704,estimated,False
+burden_2021,NAFLD,Total burden related to Non-alcoholic fatty liver disease (NAFLD),201,0.32771095019949753,estimated,True
+burden_2021,NMSCancer,Non-melanoma skin cancer,201,-0.1903073740209842,estimated,False
+burden_2021,NRVHD,Non-rheumatic valvular heart disease,201,-0.02670902911186641,estimated,False
+burden_2021,NasopharynxCancer,Nasopharynx cancer,201,-0.03622580168464608,estimated,False
+burden_2021,NeonatalDisorders,Neonatal disorders,201,,infant-only definition,False
+burden_2021,NeonatalInfections,Neonatal sepsis and other neonatal infections,201,,infant-only definition,False
+burden_2021,Neoplasms,Neoplasms,201,,parent cancer aggregate,False
+burden_2021,NeuroDisorders,Neurological disorders,201,0.32189448795625836,estimated,False
+burden_2021,NeuroPNTumors,Neuroblastoma and other peripheral nervous cell tumors,201,-0.4381350672380671,estimated,False
+burden_2021,NonHodgkinLymphoma,Non-Hodgkin lymphoma,201,-0.09908674449534505,estimated,False
+burden_2021,NutriDeficien,Nutritional deficiencies,201,0.21082902320082755,estimated,False
+burden_2021,OtherCRD,Other chronic respiratory diseases,201,0.1323067829170977,estimated,False
+burden_2021,OtherIID,Other intestinal infectious diseases,201,0.35480271907787797,estimated,False
+burden_2021,OtherPneumoconiosis,Other pneumoconiosis,201,0.30323629377863165,estimated,False
+burden_2021,OvarianCancer,Ovarian cancer,201,,sex-specific disease,False
+burden_2021,PAH,Pulmonary Arterial Hypertension,201,0.012667356287867594,estimated,False
+burden_2021,PEM,Protein-energy malnutrition,201,0.21577656273089998,estimated,False
+burden_2021,PIIO,Paralytic ileus and intestinal obstruction,201,0.32056302645189894,estimated,False
+burden_2021,PTBirth,Neonatal preterm birth,201,,infant-only definition,False
+burden_2021,PUD,Peptic ulcer disease,201,0.31371361016698684,estimated,False
+burden_2021,PancreaticCancer,Pancreatic cancer,201,-0.10171420127087337,estimated,False
+burden_2021,Pancreatitis,Pancreatitis,201,0.11543520023644155,estimated,False
+burden_2021,ParkinsonDisease,Parkinson's disease,201,0.23055711541303384,estimated,False
+burden_2021,Pneumoconiosis,Coal workers pneumoconiosis,201,0.31582089552238807,estimated,False
+burden_2021,ProstateCancer,Prostate cancer,201,,sex-specific disease,False
+burden_2021,RA,Rheumatoid arthritis,201,-0.35783803753509685,estimated,False
+burden_2021,RHD,Rheumatic heart disease,201,0.3467016403132851,estimated,False
+burden_2021,RIandTB,Respiratory infections and tuberculosis,201,0.17092803310181764,estimated,False
+burden_2021,SAH,Subarachnoid hemorrhage,201,-0.015875572631890055,estimated,False
+burden_2021,SIDS,Sudden infant death syndrome,201,,infant-only definition,False
+burden_2021,STSarcomas,Soft tissue and other extraosseous sarcomas,201,-0.14508497118368552,estimated,False
+burden_2021,Silicosis,Silicosis,201,0.3726392788532585,estimated,False
+burden_2021,SkinSD,Skin and subcutaneous diseases,201,-0.13109206443032362,estimated,False
+burden_2021,StomachCancer,Stomach cancer,201,0.18921087631151176,estimated,False
+burden_2021,Stroke,Stroke,201,0.3792478203044185,estimated,False
+burden_2021,T1DM,Diabetes mellitus type 1,201,-0.05578247376976504,estimated,False
+burden_2021,T2DM,Diabetes mellitus type 2,201,0.18859760602925965,estimated,False
+burden_2021,TBLCancer,"Tracheal, bronchus, and lung cancer",201,-0.0013551056598197135,estimated,False
+burden_2021,TesticularCancer,Testicular cancer,201,,sex-specific disease,False
+burden_2021,ThyroidCancer,Thyroid cancer,201,-0.08070193586522832,estimated,False
+burden_2021,TotalCancers,Total cancers,201,,parent cancer aggregate,False
+burden_2021,Tuberculosis,Tuberculosis,201,0.40308556228757203,estimated,False
+burden_2021,UGIDiseases,Upper digestive system diseases,201,0.31265996748928626,estimated,False
+burden_2021,URI,Upper respiratory infections,201,0.3311718634550022,estimated,False
+burden_2021,UTIandIN,Urinary tract infections and interstitial nephritis,201,-0.2926052903797843,estimated,False
+burden_2021,Urolithiasis,Urolithiasis,201,-0.014185015516477021,estimated,False
+burden_2021,UterineCancer,Uterine cancer,201,,sex-specific disease,False
+burden_2021,UterineFibroids,Uterine fibroids,201,,sex-specific disease,False
+burden_2021,VID,Vascular intestinal disorders,201,-0.15638983301315207,estimated,False
+burden_2021,VZVandHZ,Varicella and herpes zoster,201,0.3958711393527413,estimated,False
+burden_2021,XDRTB,Extensively drug-resistant tuberculosis,201,0.2620127087335599,estimated,False
+change_2010_2021,AF,Atrial fibrillation and flutter,201,-0.0444185015516477,estimated,False
+change_2010_2021,AGN,Acute glomerulonephritis,201,0.4466174080094577,estimated,False
+change_2010_2021,AlcoholUseDisorder,Alcohol use disorders,201,-0.030097532141273833,estimated,False
+change_2010_2021,Appendicitis,Appendicitis,201,0.27311807300133,estimated,False
+change_2010_2021,Asbestosis,Asbestosis,201,0.25209250775823855,estimated,False
+change_2010_2021,Asthma,Asthma,201,0.38516624796808036,estimated,False
+change_2010_2021,BCNSCancer,Brain and central nervous system cancer,201,0.00847199645337668,estimated,False
+change_2010_2021,BSkinDiseases,Bacterial skin diseases,201,0.3545278557706517,estimated,False
+change_2010_2021,BladderCancer,Bladder cancer,201,0.044975616964681546,estimated,False
+change_2010_2021,BreastCancer,Breast cancer,201,-0.1495655386434166,estimated,False
+change_2010_2021,BurkittLymphoma,Burkitt lymphoma,201,0.13779961578247377,estimated,False
+change_2010_2021,CKD,Chronic kidney disease,201,0.2799157676961726,estimated,False
+change_2010_2021,CKD1,Chronic kidney disease due to diabetes mellitus type 1,201,0.27797990246785875,estimated,False
+change_2010_2021,CKD2,Chronic kidney disease due to diabetes mellitus type 2,201,0.22241318161666912,estimated,False
+change_2010_2021,CLD,Cirrhosis and other chronic liver diseases,201,0.4180759568494163,estimated,False
+change_2010_2021,CMY,Cardiomyopathy and myocarditis,201,0.1613225949460618,estimated,False
+change_2010_2021,COPD,Chronic obstructive pulmonary disease,201,0.23720998965568202,estimated,False
+change_2010_2021,COVID19,COVID-19,201,-0.10715383478646373,estimated,False
+change_2010_2021,COVID19relatedOutcome,Other COVID-19 pandemic-related outcomes,201,-0.19070489138466085,estimated,False
+change_2010_2021,CRD,Chronic respiratory diseases,201,0.31741244273681096,estimated,False
+change_2010_2021,CVD,Cardiovascular diseases,201,0.09579281808777892,estimated,False
+change_2010_2021,CervicalCancer,Cervical cancer,201,,sex-specific disease,False
+change_2010_2021,CoalWrkPneumoconiosis,Pneumoconiosis,201,0.32381853110684206,estimated,False
+change_2010_2021,ColonRectumCancer,Colon and rectum cancer,201,0.039371952120585196,estimated,False
+change_2010_2021,Decubitusulcer,Decubitus ulcer,201,0.10352741244273682,estimated,False
+change_2010_2021,Dementias,Alzheimer's disease and other dementias,201,-0.13317866114969706,estimated,False
+change_2010_2021,Diabetes,Diabetes mellitus,201,0.19052903797842471,estimated,False
+change_2010_2021,DiarrhealDiseases,Diarrheal diseases,201,0.3305970149253732,estimated,False
+change_2010_2021,EMBIDisorders,"Endocrine, metabolic, blood, and immune disorders",201,0.20237328210432984,estimated,False
+change_2010_2021,EatingDisorders,Eating disorders,201,0.061539825624353485,estimated,False
+change_2010_2021,EctopicPregnancy,Ectopic pregnancy,201,,sex-specific disease,False
+change_2010_2021,EntericInfection,Enteric infections,201,0.34625240135953894,estimated,False
+change_2010_2021,EsophagealCancer,Esophageal cancer,201,0.10350081276784395,estimated,False
+change_2010_2021,EyeCancer,Eye cancer,201,0.22840106398699572,estimated,False
+change_2010_2021,GBTCancer,Gallbladder and biliary tract cancer,201,-0.052300871878232603,estimated,False
+change_2010_2021,GallBiliaryDiseases,Gallbladder and biliary diseases,201,0.25780552682133884,estimated,False
+change_2010_2021,GandD,Gastritis and duodenitis,201,0.302532880153687,estimated,False
+change_2010_2021,HBV,Total burden related to hepatitis B,201,0.66027338554751,estimated,True
+change_2010_2021,HCV,Total burden related to hepatitis C,201,0.5567385843061919,estimated,True
+change_2010_2021,HHD,Hypertensive heart disease,201,0.3361888576917394,estimated,False
+change_2010_2021,HIVandAIDS,HIV/AIDS,201,0.16910595537165657,estimated,False
+change_2010_2021,Hernia,"Inguinal, femoral, and abdominal hernia",201,0.36478055268213394,estimated,False
+change_2010_2021,HodgkinLymphoma,Hodgkin lymphoma,201,-0.12111275306635141,estimated,False
+change_2010_2021,IBD,Inflammatory bowel disease,201,-0.007511452637801094,estimated,False
+change_2010_2021,ICH,Intracerebral hemorrhage,201,0.4512028964090439,estimated,False
+change_2010_2021,IHD,Ischemic heart disease,201,-0.07519432540268953,estimated,False
+change_2010_2021,ILD,Interstitial lung disease and pulmonary sarcoidosis,201,0.31088961134919463,estimated,False
+change_2010_2021,IdiopathicEpilepsy,Idiopathic epilepsy,201,0.09855327323777154,estimated,False
+change_2010_2021,IschemicStroke,Ischemic stroke,201,0.08792818087778927,estimated,False
+change_2010_2021,KidneyCancer,Kidney cancer,201,0.06430619181321118,estimated,False
+change_2010_2021,LOCancer,Lip and oral cavity cancer,201,0.05830796512487069,estimated,False
+change_2010_2021,LRI,Lower respiratory infections,201,0.40150731491059555,estimated,False
+change_2010_2021,LarynxCancer,Larynx cancer,201,-0.0739633515590365,estimated,False
+change_2010_2021,Leukemia,Leukemia,201,-0.04077877937047436,estimated,False
+change_2010_2021,LiverCancer,Liver cancer,0,,index outcome,False
+change_2010_2021,MBCNeoplasm,Malignant neoplasm of bone and articular cartilage,201,0.07397517363676667,estimated,False
+change_2010_2021,MDRTB,Multidrug-resistant tuberculosis without extensive drug resistance,201,0.306383921974287,estimated,False
+change_2010_2021,MMHNeoplasm,"Myelodysplastic, myeloproliferative, and other hematopoietic neoplasms",201,0.21140978276932174,estimated,False
+change_2010_2021,MSD,Musculoskeletal disorders,201,0.08070636914437714,estimated,False
+change_2010_2021,MSM,Malignant skin melanoma,201,-0.017376976503620512,estimated,False
+change_2010_2021,Measles,Measles,201,0.2948100051893811,estimated,False
+change_2010_2021,MentalDisorders,Mental disorders,201,0.061539825624353485,estimated,False
+change_2010_2021,Mesothelioma,Mesothelioma,201,-0.09990246785872617,estimated,False
+change_2010_2021,MotorNeuronDisease,Motor neuron disease,201,0.15276341066942517,estimated,False
+change_2010_2021,MultipleMyeloma,Multiple myeloma,201,0.027480419683759423,estimated,False
+change_2010_2021,MultipleSclerosis,Multiple sclerosis,201,-0.04804344613565834,estimated,False
+change_2010_2021,NAFLD,Total burden related to Non-alcoholic fatty liver disease (NAFLD),201,0.453545145559332,estimated,True
+change_2010_2021,NMSCancer,Non-melanoma skin cancer,201,-0.02653317570563027,estimated,False
+change_2010_2021,NRVHD,Non-rheumatic valvular heart disease,201,0.17816314467267624,estimated,False
+change_2010_2021,NasopharynxCancer,Nasopharynx cancer,201,-0.04608837003103296,estimated,False
+change_2010_2021,NeonatalDisorders,Neonatal disorders,201,,infant-only definition,False
+change_2010_2021,NeonatalInfections,Neonatal sepsis and other neonatal infections,201,,infant-only definition,False
+change_2010_2021,Neoplasms,Neoplasms,201,,parent cancer aggregate,False
+change_2010_2021,NeuroDisorders,Neurological disorders,201,0.044805674597310476,estimated,False
+change_2010_2021,NeuroPNTumors,Neuroblastoma and other peripheral nervous cell tumors,201,-0.1887971035909561,estimated,False
+change_2010_2021,NonHodgkinLymphoma,Non-Hodgkin lymphoma,201,0.061253140239397076,estimated,False
+change_2010_2021,NutriDeficien,Nutritional deficiencies,201,0.35211762967341514,estimated,False
+change_2010_2021,OtherCRD,Other chronic respiratory diseases,201,0.15258460174375646,estimated,False
+change_2010_2021,OtherIID,Other intestinal infectious diseases,201,0.4084468745382001,estimated,False
+change_2010_2021,OtherPneumoconiosis,Other pneumoconiosis,201,0.43072853554012125,estimated,False
+change_2010_2021,OvarianCancer,Ovarian cancer,201,,sex-specific disease,False
+change_2010_2021,PAH,Pulmonary Arterial Hypertension,201,-0.03956849416284912,estimated,False
+change_2010_2021,PEM,Protein-energy malnutrition,201,0.3397960691591547,estimated,False
+change_2010_2021,PIIO,Paralytic ileus and intestinal obstruction,201,0.22653169794591402,estimated,False
+change_2010_2021,PTBirth,Neonatal preterm birth,201,,infant-only definition,False
+change_2010_2021,PUD,Peptic ulcer disease,201,0.2802719077877937,estimated,False
+change_2010_2021,PancreaticCancer,Pancreatic cancer,201,0.054527855770651695,estimated,False
+change_2010_2021,Pancreatitis,Pancreatitis,201,-0.015339145854883997,estimated,False
+change_2010_2021,ParkinsonDisease,Parkinson's disease,201,0.15982710211319637,estimated,False
+change_2010_2021,Pneumoconiosis,Coal workers pneumoconiosis,201,0.2749032067385843,estimated,False
+change_2010_2021,ProstateCancer,Prostate cancer,201,,sex-specific disease,False
+change_2010_2021,RA,Rheumatoid arthritis,201,-0.038915324368257724,estimated,False
+change_2010_2021,RHD,Rheumatic heart disease,201,0.38187971035909557,estimated,False
+change_2010_2021,RIandTB,Respiratory infections and tuberculosis,201,-0.028050834934239693,estimated,False
+change_2010_2021,SAH,Subarachnoid hemorrhage,201,0.06759272942219596,estimated,False
+change_2010_2021,SIDS,Sudden infant death syndrome,201,,infant-only definition,False
+change_2010_2021,STSarcomas,Soft tissue and other extraosseous sarcomas,201,0.1986641052164918,estimated,False
+change_2010_2021,Silicosis,Silicosis,201,0.27709324663809665,estimated,False
+change_2010_2021,SkinSD,Skin and subcutaneous diseases,201,0.36062065908083346,estimated,False
+change_2010_2021,StomachCancer,Stomach cancer,201,0.03500369439929068,estimated,False
+change_2010_2021,Stroke,Stroke,201,0.31016994236737105,estimated,False
+change_2010_2021,T1DM,Diabetes mellitus type 1,201,0.12715383478646372,estimated,False
+change_2010_2021,T2DM,Diabetes mellitus type 2,201,0.19118959657159748,estimated,False
+change_2010_2021,TBLCancer,"Tracheal, bronchus, and lung cancer",201,-0.08209989655681986,estimated,False
+change_2010_2021,TesticularCancer,Testicular cancer,201,,sex-specific disease,False
+change_2010_2021,ThyroidCancer,Thyroid cancer,201,0.069742869809369,estimated,False
+change_2010_2021,TotalCancers,Total cancers,201,,parent cancer aggregate,False
+change_2010_2021,Tuberculosis,Tuberculosis,201,0.4281912221072854,estimated,False
+change_2010_2021,UGIDiseases,Upper digestive system diseases,201,0.2926673562878676,estimated,False
+change_2010_2021,URI,Upper respiratory infections,201,0.382127973991429,estimated,False
+change_2010_2021,UTIandIN,Urinary tract infections and interstitial nephritis,201,0.27425890350229054,estimated,False
+change_2010_2021,Urolithiasis,Urolithiasis,201,0.4305940594059406,estimated,False
+change_2010_2021,UterineCancer,Uterine cancer,201,,sex-specific disease,False
+change_2010_2021,UterineFibroids,Uterine fibroids,201,,sex-specific disease,False
+change_2010_2021,VID,Vascular intestinal disorders,201,-0.1445042116151914,estimated,False
+change_2010_2021,VZVandHZ,Varicella and herpes zoster,201,0.3169454706664696,estimated,False
+change_2010_2021,XDRTB,Extensively drug-resistant tuberculosis,201,-0.01305157381409783,estimated,False
